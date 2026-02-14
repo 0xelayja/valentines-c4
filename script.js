@@ -261,8 +261,8 @@ yesBtn.addEventListener("click", (e) => {
     var(--img-2)
   `;
 
-  title.textContent = "I knew you’d say yes ❤️";
-  subtitle.textContent = "Now come here… I owe you a sweet hug 💕";
+  title.textContent = "I knew it!... Let's all celebrate together ❤️";
+  subtitle.textContent = "Happy Valentine's Day 💕";
 
   noBtn.style.display = "none";
   stopMotionLoop();
